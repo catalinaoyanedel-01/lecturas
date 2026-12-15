@@ -1,2 +1,2 @@
 # lecturas
-recopilación de citas/reflexionas de textos/libros/ensayos
+recopilación de citas/reflexiones de textos/libros/ensayos
