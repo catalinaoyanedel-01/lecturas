@@ -1,5 +1,18 @@
 # la academia como creación
+`CÓMO CITAR`
+### referencia bibliográfica
+Dueñas, R., & Portal, F. (Eds.). (2025). Academia como creación: Reflexiones sobre la práctica creativa en la enseñanza del proyecto. Ediciones Academia Espacial.
 
+### dentro del texto
+- Cita parentética (al final de la frase): (Dueñas & Portal, 2025)
+- Cita narrativa (integrada en la oración): Dueñas y Portal (2025)
+- Cita textual (con número de página): (Dueñas & Portal, 2025, p. 12)
+
+### ensayo específico
+Apellido, N. (2025). Título del capítulo o ensayo. En R. Dueñas & F. Portal (Eds.), Academia como creación: Reflexiones sobre la práctica creativa en la enseñanza del proyecto (pp. xx–xx). Ediciones Academia Espacial.
+
+___________
+`CITAS`
 - Parte del desarrollo del estilo tiene que estar vinculado a la experiencia y puntos de vista propios. Tu contexto es vital para tu proceso. (58)
 - El mundo está en la cornisa, hay demasiadas problemáticas como para que el diseño sea una herramienta blanda y sin intenciones más allá de lo decorativo. (58)
 
